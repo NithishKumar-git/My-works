@@ -1,0 +1,396 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+.main-container{
+
+    width: 600px;
+}
+.first-section {
+    position: relative;
+    display: flex;
+    align-items: flex-end; 
+    justify-content: flex-start; 
+    height: 95vh;
+    background-image: url(/images/last.jpg);
+    background-size: cover;
+    padding: 40px; 
+}
+.first-section::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 780px;
+    background: linear-gradient(to top, black,rgba(255,255,255,0));
+  }
+
+.solutions {
+    position: absolute;
+    bottom: 10%; 
+    left: 5%; 
+    max-width: 500px; 
+    color: white;
+}
+
+.solutions h1 {
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 1.2;
+    position: relative;
+    text-align: start;
+   
+    
+}
+
+.solutions h4 {
+    font-size: 18px;
+    font-weight: 300;
+    margin-top: 10px;
+    position: relative;
+    text-align: start;
+   
+}
+
+.logo {
+    width: 50px; 
+    margin-bottom: 10px;
+    margin-right: 100vh;
+}
+
+
+.nav {
+    position: absolute;
+    top: 20px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+    background-color: white;
+    height: 50px;
+    width: 450px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+
+.nav>img{
+    height: 45px;
+    width: 25%;
+    margin-top: 10px;
+    margin-right: 300px;
+   
+}
+ul li {
+    list-style-type: none;
+    display: inline;
+    padding: 5px;
+    position: relative;
+    top: -40px;
+    left: 130px;
+ 
+ }
+ ul li a{
+    list-style-type: none;
+    color: black;
+    text-decoration: none;
+  }
+  .image2{
+    height: 110vh;
+    width: 600px;
+  }
+
+  
+
+
+
+
+  
+.second-section{
+    background:white;
+    height: 110vh;
+ 
+
+}
+.brian>h1{
+    padding-top: 50px;
+    justify-content: end;
+   
+}
+.brian>p{
+    font-weight: 100;
+    font-size: medium;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+    
+}
+.second-section-con1 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px; 
+    margin: auto;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 20px; 
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+    padding: 20px 0px 20px 0px;
+}
+
+.number {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    width: 40px;
+    text-align: center;
+}
+
+.image-lists {
+    width: 160px; 
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.text {
+    flex: 1; 
+   
+}
+
+.text >h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: start;
+}
+
+.text >p {
+    font-size: 14px;
+    color: #666;
+    position: relative;
+    text-align: start;
+}
+
+
+
+
+.third-section {
+    background-color: beige; 
+    padding:  0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 600px;
+
+}
+.third-section h1{
+    width: 300px;
+}
+.curved-section {
+    position: relative;
+    background:white;
+    height: 180px;
+    width: 100%;
+    clip-path: ellipse(60% 40% at 50% 20%);
+}
+.our h3{
+position: relative;
+left: 150px;
+
+
+}
+.our i{
+    margin-right: 2px;
+    font-size: 15px;
+}
+
+
+.third-section-con1 h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.results-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 600px;
+    width: 90%;
+}
+
+.proven-results {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 220px;
+    
+}
+
+.proven-results h1 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 10px;
+    width: 500px;
+}
+
+.proven-results p {
+    font-size: 16px;
+    color: #666;
+    margin-top: 10px;
+    width: 200px;
+    padding: 5px;
+}
+
+
+.proven-results i {
+    font-size: 20px;
+    color: white;
+    background-color: black;
+    padding: 15px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.lets-talk {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 800px;
+  
+    background-image: url(/images/first.jpg);
+    width: 600px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 120vh;
+    position: absolute;
+  }
+  .lets-talk::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 500px;
+    background: linear-gradient(to bottom, beige,rgba(255,255,255,0));
+  }
+  .lets-talk h2 {
+    width: 250px;
+    text-align: center;
+    position: relative;
+    margin-top: 75px;
+
+  }
+  .lets-talk p {
+    margin-top: 15px;
+    width: 390px;
+    text-align: center;
+    position: relative;
+  }
+  
+  .button {
+    margin-top: 15px;
+    padding: 10px;
+    height: 30px;
+    width: 200px;
+    color: white;
+    background-color: black;
+    text-align: center;
+    border-radius: 30px;
+    position: relative;
+  }
+  footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 250px;
+    width: 550px;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 350px;
+  }
+  .media ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 20px;
+    gap: 40px;
+    font-size: larger;
+  }
+  .media ul a {
+    text-decoration: none;
+    color: black;
+    position: relative;
+    top: 50px;
+    right:110px;
+   
+  }
+  .media p {
+    margin: 0;
+    width: 400px;
+    font-size: medium;
+    
+  }
+  .last {
+    display: flex;
+    align-items: center;
+    gap: 140px;
+    width: 200px;
+    font-size: 12px;
+    white-space: nowrap;
+    margin-top: -20px;
+    padding: 10px;
+
+  }
+  .last img{
+    height: 45px;
+    width: 110px;
+    position: relative;
+    right: 0px;
+  }
+  .last a {
+    align-items: center;
+    justify-content: center;
+    color: black;
+    text-decoration: none;
+    position:relative;
+    top: 40px;
+    right: 110px;
+    font-size: 15px;
+
+  }
+  hr{
+    width: 500px;
+  }
+
+  
+  .media a {
+    color: black;
+    width: 890px;
+    
+   
+  }
+  .media p{
+position: relative;
+left: 50px;
+top: 20px;
+  }
